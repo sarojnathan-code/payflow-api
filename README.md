@@ -5,7 +5,7 @@ Right click on any IDE and Run as --> Spring Boot App
 what each layer does
 Controller layer: Accepts requests, does the validation and forwards the request to service layer
 Service layer: Handles business logic and forwards the request to repository layer
-Repository: Saves the data to database.
+Repository: Implements JPA repository , and it provides methods for CRUD operation and saves the data to database.
 
 
 how Spring Boot's three features (embedded server, auto-configuration, production-ready defaults) appear in this PayFlow project specifically.
